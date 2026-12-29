@@ -18,7 +18,8 @@ Proyecto abierto bajo licencia GNU GPL v3.0. Las propuestas de cambios pueden en
 Desde una terminal:
 
 ```bash
-cd "Erathia Cronicles"
+git clone https://github.com/mocxsie/erathia-cronicles.git
+cd erathia-cronicles
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
