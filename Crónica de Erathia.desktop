@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Crónica de Erathia
+Comment=Generador de crónicas para Heroes of Might and Magic III
+Exec=cronica-erathia
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=true
